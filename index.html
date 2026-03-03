@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul Nayeem | Developer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background: #050505; color: white; overflow-x: hidden; }
+        #particles-js { position: fixed; width: 100%; height: 100%; z-index: -1; }
+        .glass-card { background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); backdrop-filter: blur(12px); border-radius: 24px; transition: 0.4s; }
+        .glass-card:hover { border-color: #3b82f6; transform: translateY(-10px); background: rgba(59, 130, 246, 0.05); }
+        .gradient-text { background: linear-gradient(90deg, #3b82f6, #8b5cf6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body>
+    <div id="particles-js"></div>
+
+    <nav class="p-6 flex justify-between items-center max-w-7xl mx-auto fixed w-full top-0 z-50 backdrop-blur-md">
+        <div class="text-2xl font-extrabold tracking-tighter">NAYEEM<span class="text-blue-500">.</span></div>
+        <a href="mailto:contact@nayeem.dev" class="bg-blue-600 px-6 py-2 rounded-full font-bold hover:bg-blue-700 transition shadow-lg shadow-blue-500/20">Let's Talk</a>
+    </nav>
+
+    <section class="h-screen flex flex-col justify-center items-center text-center px-4">
+        <h1 class="text-6xl md:text-9xl font-extrabold mb-4 uppercase tracking-tighter" data-aos="zoom-in">
+            Code <span class="gradient-text">Architect.</span>
+        </h1>
+        <p class="text-gray-400 text-lg md:text-2xl max-w-2xl mb-8" data-aos="fade-up" data-aos-delay="200">
+            Pioneering the <span class="text-white font-bold">Leafcode</span> language and building advanced Computer Vision systems.
+        </p>
+        <div class="flex gap-4" data-aos="fade-up" data-aos-delay="400">
+            <a href="#projects" class="border border-white/20 px-10 py-4 rounded-full hover:bg-white hover:text-black transition font-bold">View Systems</a>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 max-w-6xl mx-auto px-6">
+        <h2 class="text-4xl font-bold mb-16" data-aos="fade-right">Deep Tech Projects</h2>
+        <div class="grid md:grid-cols-2 gap-10">
+            <div class="glass-card p-10" data-aos="fade-up">
+                <div class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center mb-6">🚀</div>
+                <h3 class="text-2xl font-bold mb-4">Leafcode Language</h3>
+                <p class="text-gray-400 mb-6 leading-relaxed">A custom-built compiler featuring case-insensitive logic. Designed for high-performance and intuitive developer experience.</p>
+                <div class="flex gap-3 text-xs font-mono text-blue-400"><span>C++</span> <span>LLVM</span> <span>LEXER</span></div>
+            </div>
+            <div class="glass-card p-10" data-aos="fade-up" data-aos-delay="200">
+                <div class="w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center mb-6">👁️</div>
+                <h3 class="text-2xl font-bold mb-4">Gesture Vision System</h3>
+                <p class="text-gray-400 mb-6 leading-relaxed">Turning any projected surface into a smart whiteboard using real-time OpenCV hand-tracking and gesture mapping.</p>
+                <div class="flex gap-3 text-xs font-mono text-purple-400"><span>Python</span> <span>OpenCV</span> <span>Mediapipe</span></div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        particlesJS("particles-js", {
+            "particles": {
+                "number": { "value": 80 },
+                "color": { "value": "#ffffff" },
+                "shape": { "type": "circle" },
+                "opacity": { "value": 0.2 },
+                "size": { "value": 2 },
+                "line_linked": { "enable": true, "distance": 150, "color": "#ffffff", "opacity": 0.1, "width": 1 },
+                "move": { "enable": true, "speed": 2 }
+            },
+            "interactivity": {
+                "events": { "onhover": { "enable": true, "mode": "repulse" } }
+            }
+        });
+    </script>
+</body>
+</html>
